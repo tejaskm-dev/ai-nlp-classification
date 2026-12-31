@@ -1,0 +1,8 @@
+Rohan Varghese
+Data Science & Machine Learning Enthusiast
+Reach me at rohan_varghese99@yahoo.co.in
+Tel: +91 81294 67011
+
+Projects
+- Sentiment analysis pipeline using scikit-learn and TF-IDF.
+- Historical rainfall forecasting with PyTorch LSTM.

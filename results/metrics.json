@@ -1,0 +1,70 @@
+[
+  {
+    "model": "TextBlob (Lexicon)",
+    "accuracy": 0.692,
+    "f1_score": 0.7547,
+    "precision": 0.6271,
+    "recall": 0.9475,
+    "confusion_matrix": [
+      [
+        873,
+        1127
+      ],
+      [
+        105,
+        1895
+      ]
+    ]
+  },
+  {
+    "model": "Multinomial Naive Bayes",
+    "accuracy": 0.8575,
+    "f1_score": 0.8586,
+    "precision": 0.8519,
+    "recall": 0.8655,
+    "confusion_matrix": [
+      [
+        1699,
+        301
+      ],
+      [
+        269,
+        1731
+      ]
+    ]
+  },
+  {
+    "model": "Linear SVM",
+    "accuracy": 0.8838,
+    "f1_score": 0.8864,
+    "precision": 0.8663,
+    "recall": 0.9075,
+    "confusion_matrix": [
+      [
+        1720,
+        280
+      ],
+      [
+        185,
+        1815
+      ]
+    ]
+  },
+  {
+    "model": "Random Forest",
+    "accuracy": 0.8205,
+    "f1_score": 0.8245,
+    "precision": 0.8064,
+    "recall": 0.8435,
+    "confusion_matrix": [
+      [
+        1595,
+        405
+      ],
+      [
+        313,
+        1687
+      ]
+    ]
+  }
+]

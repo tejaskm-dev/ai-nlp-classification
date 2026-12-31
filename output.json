@@ -1,0 +1,47 @@
+{
+  "resumes": [
+    {
+      "file": "resume_1.txt",
+      "candidate": "Arjun Menon",
+      "emails": [
+        "arjun.menon24@gmail.com"
+      ],
+      "phone_numbers": [
+        "+91 98470 51234"
+      ]
+    },
+    {
+      "file": "resume_2.txt",
+      "candidate": "Neha Krishnan",
+      "emails": [
+        "neha.krishnan@asiet.ac.in",
+        "nehak.work@outlook.com"
+      ],
+      "phone_numbers": [
+        "(0484) 246-3825",
+        "+91-94471-88902"
+      ]
+    },
+    {
+      "file": "resume_3.txt",
+      "candidate": "Rohan Varghese",
+      "emails": [
+        "rohan_varghese99@yahoo.co.in"
+      ],
+      "phone_numbers": [
+        "+91 81294 67011"
+      ]
+    },
+    {
+      "file": "resume_4.txt",
+      "candidate": "Diya Sebastian",
+      "emails": [
+        "diya.sebastian@proton.me"
+      ],
+      "phone_numbers": [
+        "90721-33456",
+        "+1 (415) 555-0194"
+      ]
+    }
+  ]
+}
